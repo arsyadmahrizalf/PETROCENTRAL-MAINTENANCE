@@ -1,0 +1,6 @@
+{
+  "name": "Computerized Maintenance Management System",
+  "description": "Computerized Maintenance Management System for PT PETROCENTRAL with historical maintenance logs and downtime analytics",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

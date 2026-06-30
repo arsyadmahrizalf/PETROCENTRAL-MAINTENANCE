@@ -1,0 +1,62 @@
+[
+  {
+    "id": "u-primary-arsyad",
+    "full_name": "Arsyad Mahrizal",
+    "email": "arsyadmahrizalf08@gmail.com",
+    "role": "Admin",
+    "department": "Management",
+    "status": "Active",
+    "password": "password123",
+    "created_at": "2026-06-14T08:00:00Z",
+    "last_login": "2026-06-19T07:12:00Z",
+    "whatsapp_number": "6281234567890"
+  },
+  {
+    "id": "u1111111-1111-1111-1111-111111111111",
+    "full_name": "Agus Setiawan",
+    "email": "agus.setiawan@petrocentral.com",
+    "role": "Technician",
+    "department": "Machining",
+    "status": "Active",
+    "password": "password123",
+    "created_at": "2026-01-10T08:00:00Z",
+    "last_login": null,
+    "whatsapp_number": "6281234567891"
+  },
+  {
+    "id": "u2222222-2222-2222-2222-222222222222",
+    "full_name": "Budi Raharjo",
+    "email": "budi.raharjo@petrocentral.com",
+    "role": "Technician",
+    "department": "Assembly",
+    "status": "Active",
+    "password": "password123",
+    "created_at": "2026-01-12T09:30:00Z",
+    "last_login": null,
+    "whatsapp_number": "6281234567892"
+  },
+  {
+    "id": "u3333333-3333-3333-3333-333333333333",
+    "full_name": "Citra Lestari",
+    "email": "citra.lestari@petrocentral.com",
+    "role": "Supervisor",
+    "department": "Quality Assurance",
+    "status": "Active",
+    "password": "password123",
+    "created_at": "2025-12-01T07:15:00Z",
+    "last_login": null,
+    "whatsapp_number": "6281234567893"
+  },
+  {
+    "id": "admin-1",
+    "full_name": "Hendra Wijaya",
+    "email": "hendra.wijaya@petrocentral.com",
+    "role": "Admin",
+    "department": "Management",
+    "status": "Active",
+    "password": "password123",
+    "created_at": "2025-11-10T10:00:00Z",
+    "last_login": null,
+    "whatsapp_number": "6281234567894"
+  }
+]
